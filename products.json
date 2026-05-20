@@ -1,0 +1,29 @@
+[
+    
+    {
+        "id": 1,
+        "product": "clavier",
+        "price": "200 dh"
+    },
+{
+        "id": 2,
+        "product": "Laptop",
+        "prix": "300 dh"
+    },
+{
+        "id": 3,
+        "product": "screeen",
+        "prix": "560 dh"
+    },
+{
+        "id": 4,
+        "product": "mouse",
+        "prix": "360 dh"
+    },
+{
+        "id": 5,
+        "product": "speaker",
+        "prix": "560 dh"
+    }
+    
+]
